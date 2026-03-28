@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Resume Portfolio</title>
+  <meta
+    name="description"
+    content="Resume-style portfolio website template for showcasing experience, projects, and career highlights."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="page-orb orb-left" aria-hidden="true"></div>
+    <div class="page-orb orb-right" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <span class="brand-mark">YN</span>
+        <span class="brand-copy">
+          <strong id="brand-name">Your Name</strong>
+          <span id="brand-role">Resume Portfolio</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Resume Portfolio Website</p>
+          <h1 id="hero-title">Your Name</h1>
+          <p class="hero-role" id="hero-role">Creative Technologist</p>
+          <p class="hero-summary" id="hero-summary"></p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Contact Me</a>
+            <a class="button button-secondary" href="#projects">View Work</a>
+            <button class="button button-ghost" id="copy-email" type="button">Copy Email</button>
+          </div>
+
+          <ul class="hero-meta" id="hero-meta" aria-label="Quick details"></ul>
+        </div>
+
+        <aside class="hero-card reveal">
+          <p class="card-label">Quick Snapshot</p>
+          <div class="hero-card-grid" id="hero-stats"></div>
+          <div class="availability-banner">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <span id="availability-text">Available for full-time and freelance work</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section section-split" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Professional story, not just a job list.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="panel reveal">
+            <p id="about-summary"></p>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Core Strengths</h3>
+            <ul class="bullet-list" id="strength-list"></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Work that shipped, scaled, and mattered.</h2>
+        </div>
+
+        <div class="timeline" id="experience-list"></div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected builds and outcomes.</h2>
+        </div>
+
+        <div class="project-grid" id="project-list"></div>
+      </section>
+
+      <section class="section section-split" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools, systems, and specialties.</h2>
+        </div>
+
+        <div class="skills-grid" id="skills-list"></div>
+      </section>
+
+      <section class="section section-split" id="education">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Background</p>
+          <h2>Education and credentials.</h2>
+        </div>
+
+        <div class="education-grid">
+          <div class="panel reveal">
+            <h3>Education</h3>
+            <div id="education-list"></div>
+          </div>
+
+          <div class="panel reveal">
+            <h3>Certificates & Extras</h3>
+            <ul class="bullet-list" id="certificate-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-split" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Open to strong teams, meaningful products, and ambitious ideas.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <article class="panel reveal">
+            <p id="contact-copy"></p>
+            <div class="contact-actions" id="contact-links"></div>
+          </article>
+
+          <article class="panel contact-panel reveal">
+            <p class="card-label">Find Me Online</p>
+            <ul class="social-list" id="social-links"></ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal">
+      <p>
+        <span id="footer-name">Your Name</span>
+        <span class="footer-divider">/</span>
+        <span id="footer-tagline">Portfolio crafted for resume-style storytelling.</span>
+      </p>
+      <p id="footer-year"></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
